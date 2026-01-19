@@ -59,6 +59,7 @@ public class AwsTopicTest {
 	public void createTopic() {
 		try{
 			//create a new SNS client and set endpoint
+			//AmazonSNSClient snsClient = (AmazonSNSClient) getSnsClient();
 			AmazonSNSClient snsClient = (AmazonSNSClient) getSnsClient();
 			//create a new SNS topic
 			CreateTopicRequest createTopicRequest = new CreateTopicRequest(topicName);
